@@ -16,8 +16,9 @@ Supports multiple gesture classes from the LeapGestRecog dataset
 
 📦 Installation
 1. Clone the repository:
-   git clone https://github.com/AS88/SCT_ML_4.git
-cd SCT_ML_4
+   git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+
 2. Install dependencies:
    pip install -r requirements.txt
 3. Download the LeapGestRecog dataset from Kaggle and place it in the project folder (not included in repo due to size).
